@@ -37,7 +37,7 @@
 
 ### 系统要求
 - Python 3.7+
-- Windows 10+/macOS 10.15+/Linux (x64)
+- Windows 10+
 
 ### 安装步骤
 ```bash
@@ -64,11 +64,7 @@ pip install -r requirements.txt
 
 1. \*\*启动程序\*\*
 
-- Windows: 双击 `ACRemover.exe`
-
-- macOS: 从Launchpad或Applications文件夹启动
-
-- Linux: 终端执行 `./AudioCoverRemover`
+- Windows: 双击 .exe/.py 格式文件
 
 2. \*\*选择模式\*\*
 
